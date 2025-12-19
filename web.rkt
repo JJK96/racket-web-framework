@@ -37,8 +37,7 @@
             #''())]))
 
 (define-syntax (start stx)
-    (with-syntax ([(route ...)
-                   routes])
+    (with-syntax ([(route ...) routes])
         (define res 
           #'(begin
                 (define-values (dispatch-url generate-url)
